@@ -102,10 +102,61 @@ I'm **Seif Eldeen** (`BIRDY141`) — an **IT Specialist**, **Business Informatio
 
 <br />
 
-<!-- Core Tech Stack Icons (Dark-Mode Safe) -->
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,go,js,android,gradle,linux,git,github,githubactions,discord,androidstudio,vscode&theme=dark" alt="Tech Stack Icons" />
-</p>
+<!-- Core Tech Stack Visual Grid -->
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="48" height="48" alt="Kotlin" /><br />
+      <b>Kotlin</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=go&theme=dark" width="48" height="48" alt="Go" /><br />
+      <b>Go</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /><br />
+      <b>JavaScript</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" height="48" alt="Android" /><br />
+      <b>Android</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=gradle&theme=dark" width="48" height="48" alt="Gradle" /><br />
+      <b>Gradle</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux" /><br />
+      <b>Linux</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" /><br />
+      <b>Git</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /><br />
+      <b>GitHub</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions" /><br />
+      <b>Actions</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=discord&theme=dark" width="48" height="48" alt="Discord" /><br />
+      <b>Discord</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" height="48" alt="Android Studio" /><br />
+      <b>Android Studio</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" /><br />
+      <b>VS Code</b>
+    </td>
+  </tr>
+</table>
 
 </div>
 
