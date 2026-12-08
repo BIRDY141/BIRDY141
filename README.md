@@ -13,7 +13,7 @@
 
 <!-- Animated Typing Hero -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=550&height=42&lines=%F0%9F%91%8B+Hello%2C+I'm+Seif+Eldeen!" alt="Hello, I'm Seif Eldeen!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&repeat=false&width=550&height=42&lines=%F0%9F%91%8B+Hello%2C+I'm+Seif+Eldeen!" alt="Hello, I'm Seif Eldeen!" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=650&height=34&lines=IT+Specialist;BIS+Graduate;FOSS+Team+for+Life" alt="IT Specialist | BIS Graduate | FOSS Team for Life" />
 </p>
