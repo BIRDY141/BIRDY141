@@ -1,0 +1,17 @@
+<svg width="450" height="195" viewBox="0 0 450 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2-light" x1="0" y1="0" x2="450" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FEF2F2"/>
+    </linearGradient>
+    <clipPath id="barClip-light">
+      <rect x="25" y="58" width="400" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="449" height="194" rx="12" fill="url(#bg2-light)" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="25" y="36" fill="#DC2626" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="18" font-weight="700">Most Used Languages</text>
+  <g clip-path="url(#barClip-light)">
+    <rect x="25.0" y="58" width="126.6" height="10" fill="#f1e05a"/><rect x="151.6" y="58" width="111.1" height="10" fill="#A97BFF"/><rect x="262.7" y="58" width="74.4" height="10" fill="#e34c26"/><rect x="337.1" y="58" width="44.0" height="10" fill="#3178c6"/><rect x="381.1" y="58" width="28.3" height="10" fill="#3572A5"/>
+  </g>
+  <circle cx="30" cy="98" r="5" fill="#f1e05a"/><text x="43" y="102" fill="#1F2937" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">JavaScript <tspan fill="#6B7280">31.7%</tspan></text><circle cx="235" cy="98" r="5" fill="#A97BFF"/><text x="248" y="102" fill="#1F2937" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">Kotlin <tspan fill="#6B7280">27.8%</tspan></text><circle cx="30" cy="126" r="5" fill="#e34c26"/><text x="43" y="130" fill="#1F2937" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">HTML <tspan fill="#6B7280">18.6%</tspan></text><circle cx="235" cy="126" r="5" fill="#3178c6"/><text x="248" y="130" fill="#1F2937" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">TypeScript <tspan fill="#6B7280">11.0%</tspan></text><circle cx="30" cy="154" r="5" fill="#3572A5"/><text x="43" y="158" fill="#1F2937" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13">Python <tspan fill="#6B7280">7.1%</tspan></text>
+</svg>
